@@ -1,0 +1,7 @@
+Question_Text,Topic,Average_Score,Attempt_Rate,Time_Taken,Difficulty_Label
+Define Ohm’s Law,Physics,8.5,0.92,45,Easy
+Derive Kirchhoff’s Voltage Law,Physics,6.2,0.65,120,Medium
+Solve dy/dx = x^2 + y,Maths,5.1,0.60,150,Medium
+Explain Maxwell’s equations,Physics,3.6,0.38,240,Hard
+What is Gauss’s Law?,Physics,7.8,0.85,60,Easy
+Derive Faraday’s Law of Induction,Physics,4.0,0.48,210,Hard
